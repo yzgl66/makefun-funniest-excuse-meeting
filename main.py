@@ -1,14 +1,20 @@
-"""One-line entry: the funniest excuse for missing a meeting.
+"""One-line excuse for missing a meeting.
 
-Prints exactly one line, as the bounty asks.
+Prints a single, hopefully funny, excuse to the terminal.
+No dependencies, no arguments, just run it.
 """
 
-LINE = "Sorry, I confidently prepared for tomorrow's meeting today, which is exactly the kind of efficiency nobody asked for."
+
+def excuse() -> str:
+    """Return the excuse of the day."""
+    return (
+        "I missed the meeting because my calendar sent me a "
+        "reminder so politely worded I thought it was optional."
+    )
 
 
 def main() -> None:
-    """Print the entry line."""
-    print(LINE)
+    print(excuse())
 
 
 if __name__ == "__main__":
